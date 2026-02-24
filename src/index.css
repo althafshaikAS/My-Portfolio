@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  background: linear-gradient(135deg, #545b7a 0%, #2a272e 25%, #9a5e3c 50%);
+  background-attachment: fixed;
+  min-height: 100vh;
+  font-family: 'Outfit', sans-serif;
+  color: #f7f3f3;
+}
+
+/* Alternative: Dark modern gradient */
+/* background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #7e22ce 100%); */
+
+/* Alternative: Sunset gradient */
+/* background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 25%, #c44569 50%, #f8b500 75%, #ffd89b 100%); */
+
+/* Alternative: Ocean gradient */
+/* background: linear-gradient(135deg, #0093E9 0%, #80D0C7 100%); */
+
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Compact global spacing for small screens */
+@media (max-width: 900px) {
+  html, body, #root {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 640px) {
+  html, body, #root {
+    font-size: 14px;
+    padding: 0;
+  }
+}
+
+/* ensure background covers and doesn't create horizontal scroll on very small devices */
+@media (max-width: 420px) {
+  body { background-size: cover; }
+}

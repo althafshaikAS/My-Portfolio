@@ -1,0 +1,203 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 150px;
+}
+.nav-menu{
+    display: flex;
+    gap: 60px;
+    list-style: none;
+    font-size: 18px;
+    align-items: center;
+
+}
+.nav-menu li a {
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.3s ease;
+}
+.nav-menu li a:hover,
+.nav-menu li a.active {
+    color: #bb6c16;
+}
+.nav-connect{
+    padding: 10px 30px;
+    border: 2px solid #c48210;
+    border-radius: 50px;
+    color: #ee9e1b;
+    font-size: 16px;
+    text-decoration: none;
+    cursor: pointer;
+    background: linear-gradient( 267deg, rgba(100, 255, 218, 0.1) 0%, rgba(100, 255, 218, 0) 100%);
+    transition: 0.5s;
+}
+.nav-connect:hover{
+    transform: scale(1.05);
+}
+.nav-close{
+    display: none;
+    width: 40px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+    
+        margin: 20px 50px;
+    }
+    .nav-connect {
+      display: none; 
+    }
+    .nav-open {
+      display: block; 
+      position: fixed;
+        right: 30px;
+      
+    }
+    .nav-close {
+      display: block; 
+      position: relative; 
+      top: 30px;
+      left: 290px;
+      width: 30px;
+    }
+    .nav-menu {
+      display: none; 
+      flex-direction: column;
+      position: fixed;
+      top: 0;
+      height: 100%;
+      width: 350px;
+      background-color: #c35c5c;
+      flex-direction: column;
+      align-items: start;
+      padding: 60px 30px;
+      gap: 30px;
+      z-index: 200;
+      align-items: start;
+      transition: right 0.5s ;
+      right: -350px;
+    }
+}
+
+@media (max-width: 900px) {
+  .navbar{ margin: 16px 24px; }
+  .nav-menu{ gap: 28px; }
+}
+
+@media (max-width: 640px) {
+  .navbar {
+    margin: 8px 0;
+    padding: 12px;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin: 12px;
+  }
+
+  .navbar h1 {
+    font-size: 18px;
+    margin: 0;
+  }
+
+  .nav-menu {
+    display: none;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    padding: 8px 0;
+    align-items: center;
+    background: transparent;
+  }
+
+  .nav-menu li {
+    width: 100%;
+    text-align: center;
+    font-size: 16px;
+    padding: 8px 0;
+  }
+
+  .nav-menu li a {
+    display: block;
+    width: 100%;
+    padding: 8px 12px;
+  }
+
+  .nav-connect{
+    padding: 8px 20px;
+    font-size: 14px;
+  }
+}
+
+/* very small / touch devices */
+@media (pointer: coarse) and (max-width: 420px) {
+  .navbar {
+    margin: 6px 0;
+    padding: 10px;
+  }
+  .navbar h1 {
+    font-size: 16px;
+    margin: 0;
+  }
+  .nav-menu li {
+    padding: 10px 12px;
+    font-size: 15px;
+  }
+}
+
+/* Android / small-phone specific fixes (portrait & touch) */
+@media (pointer: coarse) and (max-width: 420px), (max-width: 412px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin: 10px 12px;
+  }
+
+  .navbar h1 {
+    font-size: 18px;
+    line-height: 1.1;
+  }
+
+  .nav-menu {
+    width: 100%;
+    flex-direction: column;
+    gap: 6px;
+    padding: 8px 0;
+    background: transparent;
+  }
+
+  .nav-menu li {
+    width: 100%;
+    padding: 10px 12px;
+    box-sizing: border-box;
+    font-size: 16px;
+  }
+
+  .nav-menu li a {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 8px 0;
+  }
+
+  .nav-connect {
+    width: auto;
+    padding: 8px 18px;
+    font-size: 14px;
+  }
+}
+
+/* Specific common Android widths */
+@media (max-width: 393px) {
+  .navbar h1 { font-size: 17px; }
+}
+@media (max-width: 360px) {
+  .navbar h1 { font-size: 16px; }
+}

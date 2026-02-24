@@ -1,0 +1,217 @@
+.contact{
+    display: flex  ;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    margin: 50px 170px;
+    justify-content: center;
+}
+.contact-title{
+    position: relative;
+}
+.contact-title h1{
+    padding: 0px 30px;
+    font-size: 60px;
+    font-weight: 400;
+    text-align: center;
+}
+.contact-section{
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+}
+.contact-left{
+    display: flex;
+    flex-direction: column;
+    gap: 30px; 
+}
+.contact-left h2{
+    font-size: 40px;
+    font-weight: 500;
+    background: linear-gradient(270deg, #6bbfce 10%, #c77f3b 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.contact-left p{
+    font-size: 22px;
+    font-weight: 400;
+    color: #f7f3f3;
+    line-height: 35px
+}
+.contact-info{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    color: #f7f3f3;
+    font-size: 20px;
+}
+.contact-detail{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    /* make contact icons smaller and adjust label size for phones */
+    @media (max-width: 640px) {
+      .contact-detail img {
+        width: 24px;
+        height: 24px;
+        object-fit: contain;
+      }
+      .contact-detail p {
+        font-size: 15px;
+        margin: 0;
+      }
+    }
+    /* extra-small touch devices */
+    @media (pointer: coarse) and (max-width: 420px) {
+      .contact-detail img {
+        width: 20px;
+        height: 20px;
+      }
+      .contact-detail p {
+        font-size: 14px;
+      }
+    }
+}
+.contact-right{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 25px;
+}
+.contact-right label{
+    font-size: 20px;
+    color: #f7f3f3;
+    font-weight: 500;
+}
+.contact-right input{
+    width: 700px;
+    height: 60px;
+    padding-left: 20px;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    background: #0c0c0c;
+    color: #f7f3f3;
+    font-family: outfit;
+    transition: all 0.3s ease;
+}
+.contact-right input:focus{
+    outline: none;
+    box-shadow: 0 4px 12px rgba(107, 191, 206, 0.2);
+    transform: translateY(-2px);
+    background: #1a1a1a;
+}
+.contact-right textarea{
+    width: 700px;
+    height: 200px;
+    padding: 20px;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    color: #0c0c0c;
+    font-family: outfit;
+    resize: none;
+    transition: all 0.3s ease;
+}
+.contact-right textarea:focus{
+    outline: none;
+    box-shadow: 0 4px 12px rgba(107, 191, 206, 0.2);
+    transform: translateY(-2px);
+}
+.contact-submit{
+    width: 180px;
+    height: 50px;
+    background-color: #8e5103;
+    border: none;
+    border-radius: 40px;
+    color: #f7f3f3;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    padding: 5px 60px;
+    margin-bottom: 50px;
+    transition: all 0.3s ease;
+}
+.contact-submit:hover{
+    background-color: #c77f3b;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(199, 127, 59, 0.3);
+}
+.contact-submit:active{
+    transform: translateY(-1px);
+}
+
+/* Make form and layout responsive for tablets and phones */
+@media (max-width: 900px) {
+  .contact { margin: 30px 20px; padding: 16px; gap: 24px; }
+  .contact-title h1 { font-size: 40px; }
+}
+
+/* Stack layout and make fields fluid on narrow/mobile screens */
+@media (max-width: 640px) {
+  .contact { margin: 18px 10px; padding: 12px; gap: 16px; }
+  .contact-title h1 { font-size: 28px; padding: 0 8px; }
+  .contact-section { flex-direction: column; gap: 12px; align-items: center; }
+  .contact-left { text-align: center; align-items: center; }
+  .contact-left h2 { font-size: 24px; }
+  .contact-left p { font-size: 14px; line-height: 20px; max-width: 420px; }
+  .contact-info { gap: 12px; font-size: 15px; }
+  .contact-right { width: 100%; padding: 0 8px; align-items: stretch; }
+  .contact-right input, .contact-right textarea { width: 100%; max-width: 100%; padding-left: 12px; font-size: 15px; }
+  .contact-right textarea { height: 140px; }
+  .contact-submit { width: 100%; max-width: 420px; height: 48px; padding: 10px; border-radius: 10px; }
+}
+
+/* Android / touch-specific small screens (common phone widths) */
+@media (pointer: coarse) and (max-width: 420px) {
+  .contact-title h1 { font-size: 28px; }
+  .contact-left p { font-size: 14px; }
+  .contact-info { gap: 12px; font-size: 15px; }
+  .contact-right input, .contact-right textarea { font-size: 14px; padding-left: 10px; }
+  .contact-submit { font-size: 14px; height: 46px; }
+}
+
+/* Small UX touch: ensure elements have comfortable hit targets */
+.contact-right input:focus,
+.contact-right textarea:focus,
+.contact-submit:focus {
+  outline: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Snackbar (mobile only) */
+.snackbar {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%) translateY(120%);
+  bottom: 16px;
+  background: rgba(0,0,0,0.88);
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.28s ease, opacity 0.28s ease;
+  z-index: 9999;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+
+/* visible state */
+.snackbar.show {
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Only show snackbar styling on mobile; hide on larger screens */
+@media (min-width: 641px) {
+  .snackbar { display: none; }
+}
+
+/* Slight size tweak for very small screens */
+@media (max-width: 360px) {
+  .snackbar { font-size: 13px; padding: 10px 14px; bottom: 12px; }
+}

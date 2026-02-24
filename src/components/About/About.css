@@ -1,0 +1,607 @@
+.about{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    margin: 60px 0;
+    padding: 18px 12px;
+    box-sizing: border-box;
+    justify-content: center;
+}
+.about-title{
+    position: relative;
+}
+.about-title h1{
+    padding: 0px 30px;
+    font-size: 80px;
+    font-weight: 400;
+    text-align: center;
+}
+.about-section {
+  /* keep center layout; if left column removed, stack content centered */
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  /* allow stacking on narrow screens while centered */
+  flex-wrap: wrap;
+}
+.about-right {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;      /* center children horizontally */
+  text-align: center;       /* center paragraph and headings */
+  max-width: 900px;         /* constrain content width for readability */
+  width: 100%;
+  margin: 0 auto;           /* center within parent */
+  box-sizing: border-box;
+}
+.about-para{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    font-size: 22px;
+    font-weight: 400;
+    color: #ffffff; /* Changed: white color for paragraph text */
+}
+.about-para p {
+  margin: 0 auto;
+  max-width: 720px;
+  width: 100%;
+  color: #ffffff; /* keep your existing color preference */
+}
+.about-skills{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.about-skills h1{
+    font-size: 40px;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.about-skill{
+    display: flex;
+    gap: 40px;
+    align-items: center;    
+    transition: 0.3s;
+}
+.about-skill p{
+    min-width: 150px;
+    font-size: 20px;
+    font-weight: 500;
+}
+.about-skill hr{
+    outline: none;
+    border: none;
+    height: 8px;
+    width: 50%;
+    border-radius: 50px;
+    background: linear-gradient(264deg, #648798 -5.08%, #b415ff 100% );
+}
+.about-achievements{
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    margin-bottom: 80px;
+}
+.achievement{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    transition: 0.5s;
+}
+.achievement h2{
+    font-size: 60px;
+    font-weight: 600;
+    background: linear-gradient(270deg, #6bbfce 10%, #c77f3b 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+.achievement p{
+    font-size: 22px;
+    font-weight: 400;
+    color: #555555;
+}
+.about-skill:hover{
+    transform: scale(1.05);
+    /* background: linear-gradient(270deg, #6bbfce 10%, #c77f3b 100%); */
+    transition: 0.3s;
+}
+.achievement:hover{
+    transform: scale(1.12);
+    transition: 0.5s;
+}
+
+.skills-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.skill-card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  width: 120px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  background: #f9f9f9;
+}
+
+.skill-card img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 10px;
+  transition: transform 0.3s ease;
+}
+
+.skill-card:hover img {
+  transform: rotate(10deg) scale(1.1);
+}
+
+.skill-card h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #333;
+}
+
+/* Basic responsive adjustments */
+.about {
+  padding: 30px 24px; /* ensure some horizontal padding on small screens */
+  box-sizing: border-box;
+}
+
+/* Replace large desktop-only margin with safer defaults for all sizes */
+.about {
+  margin: 60px 0;
+  padding: 20px 12px;
+  gap: 40px;
+}
+
+/* Make the section layout flexible on smaller screens */
+.about-section {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: nowrap;
+}
+
+/* Ensure image scales properly */
+.about-left img {
+  max-width: 700px;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+/* Right column should be flexible */
+.about-right {
+  flex: 1 1 420px;
+  min-width: 0;
+}
+
+/* Skill cards container: allow wrapping and center */
+.skills-container {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  margin-top: 12px;
+}
+
+/* Skill card sizing */
+.skill-card {
+  width: 150px;
+  padding: 14px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+/* Achievements layout: grid-like on wide, stacked on small */
+.about-achievements {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+
+.achievement {
+  min-width: 140px;
+  text-align: center;
+  padding: 12px;
+  box-sizing: border-box;
+}
+.achievement p{
+  color: #ffffff;  
+}
+
+/* Experience section */
+.about-experience {
+  width: 100%;
+  max-width: 920px;
+  margin: 0 auto;
+  text-align: left;
+  padding: 12px 0;
+}
+
+.about-experience h1 {
+  margin: 0 0 12px 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #fff;
+  text-align: center;
+}
+
+/* grid of experience cards */
+.exp-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  align-items: stretch;
+}
+
+/* single experience card */
+.exp-card {
+  background: rgba(255,255,255,0.06);
+  border-radius: 10px;
+  padding: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  color: #fff;
+}
+.exp-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0,0,0,0.18);
+}
+.exp-title {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: #ffd89b;
+}
+.exp-company {
+  font-size: 13px;
+  color: #e6e6e6;
+  margin-bottom: 6px;
+}
+.exp-period {
+  font-size: 12px;
+  color: #bdbdbd;
+  margin-bottom: 8px;
+}
+.exp-desc {
+  font-size: 13px;
+  color: #dcdcdc;
+  line-height: 1.4;
+}
+
+/* Responsive: 2 columns on medium screens, 1 column on small */
+@media (max-width: 900px) {
+  .exp-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .about-experience h2 { font-size: 20px; }
+  .exp-grid {
+    grid-template-columns: 1fr;
+  }
+  .exp-card {
+    padding: 12px;
+    border-radius: 8px;
+  }
+  .exp-title { font-size: 15px; }
+  .exp-desc { font-size: 14px; }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .experience-section h1 { font-size: 32px; }
+  .exp-card { padding: 18px; }
+  .exp-card h3 { font-size: 20px; }
+  .exp-list li { font-size: 14px; }
+  .experience-list {
+    gap: 12px;
+  }
+  .exp-item {
+    flex: 1 1 calc(50% - 12px);
+    min-width: 220px;
+  }
+}
+
+@media (max-width: 640px) {
+  .experience-section { margin: 18px 8px; }
+  .exp-card { padding: 14px; border-radius: 10px; }
+  .exp-card h3 { font-size: 18px; }
+  .exp-list li { font-size: 13px; }
+  .experience-list {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .exp-item {
+    flex: 1 1 100%;
+    min-width: auto;
+  }
+  .experience-title h1 {
+    font-size: 28px;
+  }
+}
+
+/* ---- Mobile breakpoints ---- */
+@media (max-width: 900px) {
+  .about {
+    margin: 40px 0;
+    padding: 18px 12px;
+    gap: 28px;
+  }
+  .about-title h1 {
+    font-size: 42px;
+  }
+  .about-para {
+    font-size: 18px;
+    gap: 18px;
+  }
+  .skills-container {
+    gap: 16px;
+  }
+  .about h1 {
+    font-size: 28px;
+    width: 100%;
+  }
+  .about-para p {
+    font-size: 16px;
+    line-height: 24px;
+    width: 100%;
+  }
+  .skill-card {
+    width: 130px;
+  }
+  .about-right {
+    flex: 1 1 300px;
+  }
+}
+
+@media (max-width: 640px) {
+  .about {
+    margin: 20px 0;
+    padding: 14px 12px;
+    gap: 20px;
+  }
+  /* Stack columns vertically */
+  .about-section {
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+  }
+  .about-left,
+  .about-right {
+    width: 100%;
+  }
+  .about-left {
+    display: flex;
+    justify-content: center;
+  }
+  .about-left img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+
+  /* Headings and paragraphs scaled for mobile */
+  .about-title h1 {
+    font-size: 26px;
+    padding: 0 10px;
+  }
+  .about-para p {
+    width: 100%;
+    font-size: 15px;
+    line-height: 22px;
+    padding: 0 10px;
+  }
+
+  /* two-column skills on mobile */
+  .skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    padding: 0 8px;
+    box-sizing: border-box;
+  }
+
+  .skill-card {
+    width: calc(50% - 12px);
+    padding: 12px;
+    box-sizing: border-box;
+    text-align: center;
+  }
+
+  .skill-card img {
+    width: 48px;
+    height: 48px;
+  }
+
+  .about-achievements {
+    gap: 12px;
+    margin-top: 18px;
+  }
+  .achievement {
+    flex: 1 1 calc(50% - 10px);
+    min-width: 120px;
+    padding: 10px;
+  }
+}
+
+/* Experience section */
+.experience-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 28px 0;
+}
+
+.experience-section h1 {
+  font-size: 40px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  text-align: center; /* center the title */
+}
+
+.experience-container {
+  display: flex;
+  gap: 16px;
+  flex-direction: row;
+  justify-content: center;
+  margin-top: 12px;
+  flex-wrap: wrap; /* allow wrapping on very small screens */
+}
+
+.experience-card {
+  background: #ffffff;
+  border: 1px solid rgba(200, 130, 16, 0.2);
+  border-radius: 16px;
+  padding: 12px;
+  width: 800px; /* increased for single card containing both roles */
+  text-align: left;
+  transition: all 0.35s ease;
+  color: #333333;
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.experience-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(107, 191, 206, 0.05) 0%, rgba(199, 127, 59, 0.03) 100%);
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+}
+
+.experience-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(200, 130, 16, 0.6);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+.experience-card:hover::before {
+  opacity: 1;
+}
+
+.experience-card h3 {
+  font-size: 18px; /* slightly reduced */
+  font-weight: 600;
+  margin: 0 0 8px 0;
+  color: #0d7a8a;
+}
+
+.experience-card .company {
+  font-weight: 500;
+  color: #555;
+  margin: 0 0 4px 0;
+}
+
+.experience-card .duration {
+  font-size: 14px;
+  color: #777;
+  margin: 0 0 12px 0;
+}
+
+.experience-card p {
+  font-size: 14px;
+  line-height: 20px;
+  color: #666;
+  margin: 0;
+}
+
+.experience-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0;
+}
+
+.experience-card li {
+  font-size: 13px; /* slightly reduced */
+  line-height: 18px; /* adjusted */
+  color: #666;
+  margin-bottom: 6px;
+  padding-left: 16px;
+  position: relative;
+}
+
+.experience-card li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: #6bbfce;
+  font-weight: bold;
+}
+
+.experience-role {
+  margin-bottom: 20px;
+}
+
+.experience-role:last-child {
+  margin-bottom: 0;
+}
+
+.role-separator {
+  border: none;
+  height: 1px;
+  background: rgba(200, 130, 16, 0.3);
+  margin: 20px 0;
+}
+
+/* Responsive for mobile */
+@media (max-width: 640px) {
+  .experience-container {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .experience-card {
+    width: 100%;
+    padding: 10px;
+  }
+  .experience-role {
+    margin-bottom: 15px;
+  }
+  .role-separator {
+    margin: 15px 0;
+  }
+}
+
+@media (max-width: 360px) {
+  .experience-card {
+    width: 100%;
+    padding: 8px;
+  }
+}
+
+/* Small UX touches for touch targets */
+.skill-card,
+.achievement {
+  -webkit-tap-highlight-color: rgba(0,0,0,0.05);
+}
