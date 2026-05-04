@@ -63,7 +63,7 @@ function Hero() {
 
   const startCounters = () => {
     // Years: animate to 2.5
-    const targetYears = 2
+    const targetYears = 3.5
     let y = 0
     const yInterval = setInterval(() => {
       y = +(y + 0.1).toFixed(1)
